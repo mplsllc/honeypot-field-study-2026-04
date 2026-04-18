@@ -1,0 +1,62 @@
+ip,country,asn_number,asn_name,network_name,hosting_company,abuse_email,is_datacenter,is_proxy,total_hits,traps_triggered,login_attempts,bombs_served,open_ports,http_server,http_title,ssh_banner,first_seen,last_seen,probed_at
+2a06:98c0:3600::103,SE,132892,CLOUDFLARE,,"Cloudflare, Inc.",abuse@cloudflare.com,t,t,656,9,0,9,,,,,2026-03-29,2026-03-30,
+185.177.72.30,FR,211590,BUCKLOG - Bucklog SARL,FR-FBW-NETWORKS-20161110,,bucklog@tutamail.com,f,f,372,1,0,0,{22},,,SSH-2.0-OpenSSH_9.2p1 Debian-2+deb12u7,2026-03-30,2026-03-30,2026-04-07
+23.101.8.77,,8075,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation,MSFT,American Registry for Internet Numbers,abuse@microsoft.com,t,f,155,6,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+20.91.240.203,,8075,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation,MSFT,American Registry for Internet Numbers,abuse@microsoft.com,t,f,141,3,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+20.63.96.180,CA,8075,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation,MSFT,American Registry for Internet Numbers,abuse@microsoft.com,t,f,100,7,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+20.78.145.252,,8075,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation,MSFT,American Registry for Internet Numbers,abuse@microsoft.com,t,f,40,5,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+93.123.109.214,NL,48090,DMZHOST - TECHOFF SRV LIMITED,TECHOFF_SRV_LIMITED,TECHOFF_SRV_LIMITED,dmzhostabuse@gmail.com,f,f,10,6,0,2,{22},,,SSH-2.0-OpenSSH_8.9p1 Ubuntu-3ubuntu0.14,2026-03-30,2026-03-30,2026-04-07
+172.71.184.176,,13335,CLOUDFLARENET - Cloudflare,CLOUDFLARENET,"Cloudflare, Inc.",abuse@cloudflare.com,t,t,4,3,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+209.141.44.76,US,53667,PONYNET - FranTech Solutions,PONYNET-04,American Registry for Internet Numbers,admin@frantech.ca,f,f,4,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+45.148.10.4,NL,48090,DMZHOST - TECHOFF SRV LIMITED,DMZHOST,,dmzhostabuse@gmail.com,f,f,4,1,0,0,{},,,,2026-03-29,2026-03-30,2026-04-07
+207.211.167.189,US,31898,ORACLE-BMC-31898 - Oracle Corporation,APPLIEDT-CFD3A700-24,American Registry for Internet Numbers,jerabek@hsq.com,t,f,3,3,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+141.98.11.209,LT,209605,HOSTBALTIC - UAB Host Baltic,LT-HOSTBALTIC-11,,admin@serveroffer.lt,f,f,3,2,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+107.189.10.248,CH,53667,PONYNET - FranTech Solutions,BUYVM-LUXEMBOURG-03,American Registry for Internet Numbers,admin@frantech.ca,f,f,3,1,0,0,{},,,,2026-03-29,2026-03-30,2026-04-07
+74.80.182.90,US,13737,AS-INCX - Interconnecx,CZ-MCI1-IPV4,American Registry for Internet Numbers,,f,f,3,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+45.148.10.238,NL,48090,DMZHOST - TECHOFF SRV LIMITED,DMZHOST,,dmzhostabuse@gmail.com,f,f,2,1,0,0,{22},,,SSH-2.0-OpenSSH_8.2p1 Ubuntu-4ubuntu0.13,2026-03-30,2026-03-30,2026-04-07
+172.68.10.88,,13335,CLOUDFLARENET - Cloudflare,CLOUDFLARENET,"Cloudflare, Inc.",abuse@cloudflare.com,t,t,2,2,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+45.156.87.203,NL,51396,PFCLOUD - Pfcloud UG (haftungsbeschrankt),VMHeaven,,abuse@vmheaven.io,t,f,2,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+216.126.239.79,US,14956,ROUTERHOSTING - RouterHosting LLC,ROUTERHOSTING,American Registry for Internet Numbers,abuse-reports@cloudzy.com,t,f,2,2,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+45.61.186.111,US,53667,PONYNET - FranTech Solutions,PONYNET-15,American Registry for Internet Numbers,admin@frantech.ca,f,f,2,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+217.216.37.56,SG,141995,CAPL-AS-AP Contabo Asia Private Limited,,Contabo,abuse@contabo.de,t,f,2,1,0,0,{},,,,2026-03-29,2026-03-30,2026-04-07
+199.195.251.81,US,53667,PONYNET - FranTech Solutions,PONYNET-05,American Registry for Internet Numbers,admin@frantech.ca,f,f,2,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+77.83.39.31,NL,214940,KPRONET - KPROHOST LLC,LANEDONET,LANEDONET,abuse@lanedo.net,f,f,2,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+195.178.110.160,NL,48090,DMZHOST - TECHOFF SRV LIMITED,TECHOFF_SRV_LIMITED,TECHOFF SRV LIMITED,dmzhostabuse@gmail.com,f,f,2,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+104.23.221.190,,13335,CLOUDFLARENET - Cloudflare,CLOUDFLARENET,American Registry for Internet Numbers,abuse@cloudflare.com,t,f,2,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+44.248.33.252,US,16509,AMAZON-02 - Amazon.com,AMAZO-ZPDX,"Amazon.com, Inc.",trustandsafety@support.aws.com,t,f,2,2,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+2a09:bac1:36a0:1468::242:ba,IN,13335,CLOUDFLARENET - Cloudflare,CLOUDFLAREWARP,,abuse@cloudflare.com,t,f,1,1,0,0,,,,,2026-03-30,2026-03-30,
+2a09:bac5:3e0c:1a46::29e:31,IN,13335,CLOUDFLARENET - Cloudflare,CLOUDFLAREWARP,,abuse@cloudflare.com,t,f,1,1,0,0,,,,,2026-03-29,2026-03-29,
+209.141.47.233,US,53667,PONYNET - FranTech Solutions,PONYNET-04,American Registry for Internet Numbers,admin@frantech.ca,f,f,1,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+209.141.49.119,US,53667,PONYNET - FranTech Solutions,PONYNET-04,American Registry for Internet Numbers,admin@frantech.ca,f,f,1,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+209.141.59.141,US,53667,PONYNET - FranTech Solutions,PONYNET-04,American Registry for Internet Numbers,admin@frantech.ca,f,f,1,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+217.216.37.55,SG,141995,CAPL-AS-AP Contabo Asia Private Limited,TT-20251120,Contabo GmbH,abuse@contabo.de,t,f,1,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+31.171.130.100,GB,206092,SECFIREWALLAS - F.N.S. HOLDINGS LIMITED,NR-CUST-EXPRESSVPN,,abuse-reports@vpnconsumer.com,f,f,1,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+37.99.59.67,KZ,21299,KAR-TEL-AS - Kar-Tel LLC,KZ-TNSPLUS-FTTB,FTTB_Almaty,ripe-kartel-mobile@beeline.kz,f,f,1,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+45.61.184.165,US,53667,PONYNET - FranTech Solutions,PONYNET-15,American Registry for Internet Numbers,admin@frantech.ca,f,f,1,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+45.86.208.115,US,62240,CLOUVIDER - Clouvider Limited,CLOUVIDER-HB-CLIENT-3860,Customer allocation HB Client 3860,abuse@clouvider.net,f,f,1,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+78.57.171.154,LT,8764,"TELIA-LIETUVA - Telia Lietuva, AB",Telia-Lietuva,"Telia Lietuva, AB",abuse@telia.lt,f,f,1,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+2a09:bac6:d863:16aa::242:ba,IN,13335,CLOUDFLARENET - Cloudflare,CLOUDFLAREWARP,,abuse@cloudflare.com,t,f,1,1,1,0,,,,,2026-03-30,2026-03-30,
+205.185.123.125,US,53667,PONYNET - FranTech Solutions,PONYNET-03,American Registry for Internet Numbers,admin@frantech.ca,f,f,1,1,0,0,{},,,,2026-03-29,2026-03-29,2026-04-07
+45.131.193.228,US,,,,,,f,f,1,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+104.244.73.186,CH,53667,PONYNET - FranTech Solutions,PONYNET-14,American Registry for Internet Numbers,admin@frantech.ca,f,f,1,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+119.159.147.232,PK,17557,PKTELECOM-AS-PK Pakistan Telecommunication Company Limited,PTCL,HSI Lahore,abuse.irt@ptcl.net,f,f,1,1,0,0,{},,,,2026-03-29,2026-03-29,2026-04-07
+13.39.79.240,FR,16509,AMAZON-02 - Amazon.com,AMAZON-CDG,Amazon Data Services France,trustandsafety@support.aws.com,t,f,1,1,0,0,"{22,80,443}",nginx,404,SSH-2.0-OpenSSH_10.0p2 Debian-7+deb13u1,2026-03-30,2026-03-30,2026-04-07
+2804:1a30:145:b800:7534:28e8:68c1:5bba,BR,61844,VERO S.A,,,,f,f,1,1,0,0,,,,,2026-03-29,2026-03-29,
+187.120.52.217,,28598,DB3 SERVICOS DE TELECOMUNICACOES S.A,,,,f,f,1,1,0,0,{},,,,2026-03-29,2026-03-29,2026-04-07
+193.32.126.162,FR,39351,ESAB-AS - 31173 Services AB,NET-31173-193-32-126-0-24,"31173 Services AB infrastructure in Paris, FR.",abuse-cust-fr@31173.se,f,f,1,1,0,0,{},,,,2026-03-29,2026-03-29,2026-04-07
+164.90.135.59,US,14061,DIGITALOCEAN-ASN - DigitalOcean,DIGITALOCEAN-164-90-128-0,"DigitalOcean, LLC",abuse@digitalocean.com,t,f,1,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+167.172.133.233,US,14061,DIGITALOCEAN-ASN - DigitalOcean,DigitalOcean,"DigitalOcean, LLC",abuse@digitalocean.com,t,f,1,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+104.28.155.20,,13335,CLOUDFLARENET - Cloudflare,CLOUDFLARENET,American Registry for Internet Numbers,abuse@cloudflare.com,t,f,1,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+162.158.182.64,,13335,CLOUDFLARENET - Cloudflare,CLOUDFLARENET,"Cloudflare, Inc.",abuse@cloudflare.com,t,t,1,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+104.28.155.21,,13335,CLOUDFLARENET - Cloudflare,CLOUDFLARENET,American Registry for Internet Numbers,abuse@cloudflare.com,t,f,1,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+122.183.40.154,,24560,AIRTELBROADBAND-AS-AP Bharti Airtel Ltd.,TELEMEDIA-SMB-HYD,BHARTI Airtel Ltd. TELEMEDIA SERVICES,ip.misuse@airtel.com,f,f,1,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+104.23.221.191,,13335,CLOUDFLARENET - Cloudflare,CLOUDFLARENET,American Registry for Internet Numbers,abuse@cloudflare.com,t,f,1,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+145.239.10.137,FR,16276,OVH - OVH SAS,OVH-DEDICATED,OVH Dedicated Servers RBX,abuse@ovh.net,t,f,1,1,0,0,{},,,,2026-03-29,2026-03-29,2026-04-07
+156.59.29.242,JP,21859,ZEN-ECN - Zenlayer Inc,ZEN-JP,Zenlayer IP Block @Japan,abuse@zenlayer.com,f,f,1,1,0,0,"{22,443,8080}",,,SSH-2.0-OpenSSH_7.6p1,2026-03-30,2026-03-30,2026-04-07
+157.55.39.11,US,8075,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation,MSFT-GFS,Microsoft Corporation,abuse@microsoft.com,t,f,1,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+124.217.68.119,,9299,IPG-AS-AP Philippine Long Distance Telephone Company,Residential_DSL,HOME_DSL,abuse@pldt.net,f,f,1,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+141.98.11.171,LT,209605,HOSTBALTIC - UAB Host Baltic,LT-HOSTBALTIC-11,,admin@serveroffer.lt,f,f,1,1,0,0,{80},Microsoft-IIS/10.0,,,2026-03-30,2026-03-30,2026-04-07
+192.0.85.149,US,2635,AUTOMATTIC - Automattic,AUTOMATTIC,"Automattic, Inc",abuse@automattic.com,f,f,1,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+198.98.48.6,US,53667,PONYNET - FranTech Solutions,PONYNET-06,FranTech Solutions,admin@frantech.ca,f,f,1,1,0,0,{},,,,2026-03-30,2026-03-30,2026-04-07
+2401:4900:88d9:7f7c:c918:587e:d20d:2b5e,IN,24560,AIRTELBROADBAND-AS-AP Bharti Airtel Ltd.,BHARTI-MO-IN,Bharti Airtel Limited,Rahul3.Jain@airtel.com,f,f,1,1,0,0,,,,,2026-03-30,2026-03-30,
+2a01:cb19:8639:e500:5093:a194:54fa:cfef,FR,3215,AS3215 - Orange S.A.,FR-TELECOM-20051230,,gestionip.ft@orange.com,f,f,1,1,0,0,,,,,2026-03-30,2026-03-30,

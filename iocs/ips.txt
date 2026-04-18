@@ -1,0 +1,62 @@
+# Source IPs with >= 1 honeypot hit — non-Cloudflare only
+# Source: MPLS LLC honeypot study, 2026-03-29 to 2026-04-18
+# License: CC0
+# Format: IP<TAB># country / ASN / hit count
+# Confidence: high for IP itself; network attribution is medium (last probe 2026-04-07)
+#
+# Excluded: Cloudflare edge (AS13335) and CLOUDFLARE SE (AS132892). Those are shared
+# proxy exits — treating them as attacker IPs produces false positives.
+#
+# 158.94.208.25 (separate profile in ../actors/158.94.208.25-mysql-hammerer.md)
+# not listed here because it's not in tracked_attackers — see that profile for details.
+
+158.94.208.25	# DE / MySQL scanner, see actors/158.94.208.25-mysql-hammerer.md
+185.177.72.30	# FR / AS211590 BUCKLOG - Bucklog SARL / hits=372
+23.101.8.77	#  / AS8075 MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft  / hits=155
+20.91.240.203	#  / AS8075 MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft  / hits=141
+20.63.96.180	# CA / AS8075 MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft  / hits=100
+20.78.145.252	#  / AS8075 MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft  / hits=40
+93.123.109.214	# NL / AS48090 DMZHOST - TECHOFF SRV LIMITED / hits=10
+45.148.10.4	# NL / AS48090 DMZHOST - TECHOFF SRV LIMITED / hits=4
+209.141.44.76	# US / AS53667 PONYNET - FranTech Solutions / hits=4
+207.211.167.189	# US / AS31898 ORACLE-BMC-31898 - Oracle Corporation / hits=3
+74.80.182.90	# US / AS13737 AS-INCX - Interconnecx / hits=3
+107.189.10.248	# CH / AS53667 PONYNET - FranTech Solutions / hits=3
+141.98.11.209	# LT / AS209605 HOSTBALTIC - UAB Host Baltic / hits=3
+45.61.186.111	# US / AS53667 PONYNET - FranTech Solutions / hits=2
+217.216.37.56	# SG / AS141995 CAPL-AS-AP Contabo Asia Private Limited / hits=2
+77.83.39.31	# NL / AS214940 KPRONET - KPROHOST LLC / hits=2
+45.156.87.203	# NL / AS51396 PFCLOUD - Pfcloud UG (haftungsbeschrankt / hits=2
+195.178.110.160	# NL / AS48090 DMZHOST - TECHOFF SRV LIMITED / hits=2
+44.248.33.252	# US / AS16509 AMAZON-02 - Amazon.com / hits=2
+45.148.10.238	# NL / AS48090 DMZHOST - TECHOFF SRV LIMITED / hits=2
+216.126.239.79	# US / AS14956 ROUTERHOSTING - RouterHosting LLC / hits=2
+199.195.251.81	# US / AS53667 PONYNET - FranTech Solutions / hits=2
+209.141.49.119	# US / AS53667 PONYNET - FranTech Solutions / hits=1
+209.141.59.141	# US / AS53667 PONYNET - FranTech Solutions / hits=1
+217.216.37.55	# SG / AS141995 CAPL-AS-AP Contabo Asia Private Limited / hits=1
+31.171.130.100	# GB / AS206092 SECFIREWALLAS - F.N.S. HOLDINGS LIMITED / hits=1
+37.99.59.67	# KZ / AS21299 KAR-TEL-AS - Kar-Tel LLC / hits=1
+45.86.208.115	# US / AS62240 CLOUVIDER - Clouvider Limited / hits=1
+78.57.171.154	# LT / AS8764 TELIA-LIETUVA - Telia Lietuva, AB / hits=1
+45.61.184.165	# US / AS53667 PONYNET - FranTech Solutions / hits=1
+205.185.123.125	# US / AS53667 PONYNET - FranTech Solutions / hits=1
+104.244.73.186	# CH / AS53667 PONYNET - FranTech Solutions / hits=1
+119.159.147.232	# PK / AS17557 PKTELECOM-AS-PK Pakistan Telecommunicati / hits=1
+13.39.79.240	# FR / AS16509 AMAZON-02 - Amazon.com / hits=1
+2804:1a30:145:b800:7534:28e8:68c1:5bba	# BR / AS61844 VERO S.A / hits=1
+187.120.52.217	#  / AS28598 DB3 SERVICOS DE TELECOMUNICACOES S.A / hits=1
+193.32.126.162	# FR / AS39351 ESAB-AS - 31173 Services AB / hits=1
+164.90.135.59	# US / AS14061 DIGITALOCEAN-ASN - DigitalOcean / hits=1
+167.172.133.233	# US / AS14061 DIGITALOCEAN-ASN - DigitalOcean / hits=1
+122.183.40.154	#  / AS24560 AIRTELBROADBAND-AS-AP Bharti Airtel Ltd. / hits=1
+145.239.10.137	# FR / AS16276 OVH - OVH SAS / hits=1
+156.59.29.242	# JP / AS21859 ZEN-ECN - Zenlayer Inc / hits=1
+157.55.39.11	# US / AS8075 MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft  / hits=1
+124.217.68.119	#  / AS9299 IPG-AS-AP Philippine Long Distance Telep / hits=1
+141.98.11.171	# LT / AS209605 HOSTBALTIC - UAB Host Baltic / hits=1
+192.0.85.149	# US / AS2635 AUTOMATTIC - Automattic / hits=1
+198.98.48.6	# US / AS53667 PONYNET - FranTech Solutions / hits=1
+2401:4900:88d9:7f7c:c918:587e:d20d:2b5e	# IN / AS24560 AIRTELBROADBAND-AS-AP Bharti Airtel Ltd. / hits=1
+2a01:cb19:8639:e500:5093:a194:54fa:cfef	# FR / AS3215 AS3215 - Orange S.A. / hits=1
+209.141.47.233	# US / AS53667 PONYNET - FranTech Solutions / hits=1

@@ -1,0 +1,26 @@
+This repository contains material released under two licenses:
+
+───────────────────────────────────────────────────────────────────────
+1. Written analysis (all .md files, prose content)
+   License: Creative Commons Attribution 4.0 International (CC-BY-4.0)
+   Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+   You may share and adapt the analysis for any purpose, including
+   commercially, provided you give appropriate credit to MPLS LLC
+   (mp.ls) and link back to this repository.
+
+───────────────────────────────────────────────────────────────────────
+2. Data files (all files in iocs/ and data/ directories)
+   License: Creative Commons Zero (CC0 1.0)
+   Full text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+   The datasets and IOC feeds are released to the public domain.
+   Use them freely in commercial products, blocklists, detection rules,
+   research, and derivative works. No attribution required.
+
+───────────────────────────────────────────────────────────────────────
+Attribution (voluntary for data, required for analysis):
+  MPLS LLC. "Honeypot Field Study, 2026-03-29 to 2026-04-18."
+  https://github.com/<org>/<repo>
+
+Contact: hello@mp.ls

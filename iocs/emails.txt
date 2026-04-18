@@ -1,0 +1,6 @@
+# Attacker email addresses (backdoor accounts, plugin author fields)
+# Source: MPLS LLC honeypot study, 2026-03-29 to 2026-04-18
+# License: CC0
+# Format: one email per line
+
+livewire31@proton.me

@@ -1,0 +1,15 @@
+actor,ioc_type,value,confidence,sighting_count,first_seen,last_seen,context
+mrgithub89,url,https://gitlab.com/mrgithub89-group/mrgithub89-projectaa,high,3,2026-03-31,2026-04-01,GitLab group hosting C2 payloads
+mrgithub89,url,https://gitlab.com/mrgithub89-group/mrgithub89-projectaa/-/raw/main/pngoptimazie.php,high,1,2026-03-31,2026-04-01,C2 payload URL — alternate loader endpoint
+mrgithub89,url,https://gitlab.com/mrgithub89-group/mrgithub89-projectaa/-/raw/main/img_load.php,high,2,2026-03-31,2026-04-01,C2 payload URL — serves PHP code executed via @eval() on compromised sites
+ubh-livewire31,domain,ubhteam.org,high,1,2026-04-01,2026-04-01,UBH group website referenced in ubh.php plugin header
+ubh-livewire31,domain,prappo-prince.me,high,1,2026-04-01,2026-04-01,Author website from ubh.php plugin header (Author: Prappo Prince)
+ubh-livewire31,email,livewire31@proton.me,high,3,2026-03-31,2026-04-01,Backdoor admin account on dozens of compromised sites globally
+ubh-livewire31,hash,25026a2788a8b7e48f4e3a855500b5e3f35840cec53d4d40ad887006a55e7358,high,1,2026-04-01,2026-04-01,"ubh.zip — full UBH hacking toolkit (webshell, SMTP stealer, WHM cracker, symlink exploit)"
+ubh-livewire31,hash,021cc19f56bfc7deaa14c4ce9081dcd393895342392339a4577297b1355cc7a5,high,2,2026-03-31,2026-04-01,wordpressunauthorized.zip — trojanized WP plugin with Chinese-language PHP loader
+ubh-livewire31,ip,2a09:bac1:6540:8::3e6:27,low,1,2026-04-01,2026-04-01,"Cloudflare WARP exit node — uploaded ubh.zip, en-BD browser locale"
+ubh-livewire31,ip,5.189.184.89,medium,1,2026-03-31,2026-03-31,"Contabo VPS vmi3067361 (fr-FR Accept-Language, uses root/AdolfHitler88.3123)"
+ubh-livewire31,ip_range,2404:1c40:3a3::,medium,1,2026-04-01,2026-04-01,"Robi/Axiata Bangladesh — different /48 allocation, same ISP"
+ubh-livewire31,ip_range,2404:1c40:3a2::,medium,2,2026-03-31,2026-04-01,Robi/Axiata Bangladesh mobile broadband — used across multiple sessions
+ubh-livewire31,url,https://5e507815ca3d02d5.paste.se/raw,high,1,2026-03-31,2026-04-01,Secondary C2 — paste.se hosted payload
+ubh-livewire31,url,https://gitlab.com/mrgithub89-group/mrgithub89-projectaa,high,3,2026-03-31,2026-04-01,C2 payload host — GitLab repo serving PHP loaders
